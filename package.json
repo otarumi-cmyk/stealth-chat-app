@@ -1,0 +1,19 @@
+{
+  "name": "stealth-chat-app",
+  "version": "1.0.0",
+  "description": "電卓を偽装したステルスチャットアプリケーション",
+  "main": "index.html",
+  "scripts": {
+    "test": "node test.js",
+    "start": "node test.js"
+  },
+  "keywords": [
+    "calculator",
+    "chat",
+    "stealth",
+    "privacy"
+  ],
+  "author": "",
+  "license": "MIT"
+}
+

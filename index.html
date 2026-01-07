@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="シンプルな電卓アプリ">
+    <title>電卓</title>
+    <link rel="stylesheet" href="css/calculator.css">
+    <link rel="stylesheet" href="css/chat.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    <!-- 電卓モード -->
+    <div id="calculator-mode" class="mode active">
+        <div class="calculator-container">
+            <div class="calculator">
+                <div class="display-container">
+                    <div id="calculator-display" class="display">0</div>
+                </div>
+                <div class="buttons">
+                    <button class="btn btn-clear" data-action="clear">AC</button>
+                    <button class="btn btn-operator" data-action="sign">+/-</button>
+                    <button class="btn btn-operator" data-action="percent">%</button>
+                    <button class="btn btn-operator" data-action="divide">÷</button>
+                    
+                    <button class="btn btn-number" data-number="7">7</button>
+                    <button class="btn btn-number" data-number="8">8</button>
+                    <button class="btn btn-number" data-number="9">9</button>
+                    <button class="btn btn-operator" data-action="multiply">×</button>
+                    
+                    <button class="btn btn-number" data-number="4">4</button>
+                    <button class="btn btn-number" data-number="5">5</button>
+                    <button class="btn btn-number" data-number="6">6</button>
+                    <button class="btn btn-operator" data-action="subtract">-</button>
+                    
+                    <button class="btn btn-number" data-number="1">1</button>
+                    <button class="btn btn-number" data-number="2">2</button>
+                    <button class="btn btn-number" data-number="3">3</button>
+                    <button class="btn btn-operator" data-action="add">+</button>
+                    
+                    <button class="btn btn-number btn-zero" data-number="0">0</button>
+                    <button class="btn btn-number" data-action="decimal">.</button>
+                    <button class="btn btn-operator btn-equals" data-action="equals">=</button>
+                    
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- チャットモード -->
+    <div id="chat-mode" class="mode">
+        <div class="chat-container">
+            <div class="chat-header">
+                <h2>メッセージ</h2>
+                <button id="back-to-calculator" class="btn-back">電卓に戻る</button>
+            </div>
+            <div id="chat-messages" class="chat-messages"></div>
+            <div class="chat-input-container">
+                <input type="text" id="chat-input" class="chat-input" placeholder="メッセージを入力...">
+                <button id="send-button" class="btn-send">送信</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/debug.js"></script>
+    <script src="js/storage.js"></script>
+    <script src="js/calculator.js"></script>
+    <script src="js/chat.js"></script>
+    <script src="js/stealth.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
+

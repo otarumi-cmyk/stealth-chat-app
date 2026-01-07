@@ -1,0 +1,172 @@
+/* モバイル対応 (320px - 767px) */
+@media screen and (max-width: 767px) {
+    body {
+        padding: 10px;
+    }
+
+    .calculator {
+        padding: 15px;
+        border-radius: 15px;
+    }
+
+    .display {
+        font-size: 2rem;
+    }
+
+    .display-container {
+        padding: 15px;
+        min-height: 70px;
+    }
+
+    .btn {
+        padding: 15px;
+        font-size: 1.3rem;
+        min-height: 50px;
+    }
+
+    .buttons {
+        gap: 8px;
+    }
+
+    .chat-container {
+        height: 100vh;
+        max-width: 100%;
+    }
+
+    .chat-header {
+        padding: 15px;
+    }
+
+    .chat-header h2 {
+        font-size: 1.2rem;
+    }
+
+    .btn-back {
+        padding: 6px 12px;
+        font-size: 0.85rem;
+    }
+
+    .chat-messages {
+        padding: 15px;
+    }
+
+    .message {
+        max-width: 85%;
+        padding: 10px 14px;
+        font-size: 0.95rem;
+    }
+
+    .chat-input-container {
+        padding: 12px 15px;
+    }
+
+    .chat-input {
+        padding: 10px 14px;
+        font-size: 0.95rem;
+    }
+
+    .btn-send {
+        padding: 10px 20px;
+        font-size: 0.95rem;
+        min-width: 70px;
+    }
+}
+
+/* タブレット対応 (768px - 1023px) */
+@media screen and (min-width: 768px) and (max-width: 1023px) {
+    .calculator-container {
+        max-width: 450px;
+    }
+
+    .display {
+        font-size: 2.2rem;
+    }
+
+    .btn {
+        padding: 18px;
+        font-size: 1.4rem;
+    }
+
+    .chat-container {
+        max-width: 700px;
+    }
+}
+
+/* デスクトップ対応 (1024px以上) */
+@media screen and (min-width: 1024px) {
+    .calculator-container {
+        max-width: 400px;
+    }
+
+    .chat-container {
+        max-width: 600px;
+        border-radius: 10px;
+        margin: 20px auto;
+        height: calc(100vh - 40px);
+    }
+}
+
+/* 大画面対応 (1920px以上) */
+@media screen and (min-width: 1920px) {
+    .calculator-container {
+        max-width: 450px;
+    }
+
+    .display {
+        font-size: 3rem;
+    }
+
+    .btn {
+        padding: 25px;
+        font-size: 1.6rem;
+        min-height: 70px;
+    }
+
+    .chat-container {
+        max-width: 800px;
+    }
+}
+
+/* 横画面（ランドスケープ）対応 */
+@media screen and (max-height: 500px) and (orientation: landscape) {
+    .calculator {
+        padding: 10px;
+    }
+
+    .display-container {
+        padding: 10px;
+        min-height: 50px;
+        margin-bottom: 10px;
+    }
+
+    .display {
+        font-size: 1.8rem;
+    }
+
+    .btn {
+        padding: 10px;
+        font-size: 1.2rem;
+        min-height: 40px;
+    }
+
+    .buttons {
+        gap: 6px;
+    }
+}
+
+/* タッチデバイス最適化 */
+@media (hover: none) and (pointer: coarse) {
+    .btn {
+        min-height: 44px;
+        min-width: 44px;
+    }
+
+    .btn-send {
+        min-height: 44px;
+    }
+
+    .chat-input {
+        min-height: 44px;
+    }
+}
+
